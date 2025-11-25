@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISPR Internship & Career Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="attendance.css">
+     <!-- <link rel="stylesheet" href="styles.css"> -->
+</head>
+<body class="bg-gray-50">
+
+
+<!-- Header -->
+    <header class="bg-[#0b422e] 100% text-white shadow-2xl relative">
+
+        <div class="container mx-auto px-4 py-4">
+  <div class="flex items-center justify-between">
+    <div class="flex items-center space-x-4">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Pakistan_Inter_Services_%28Emblem%29.png" 
+           alt="ISPR Logo" 
+           class="h-20  w-20 rounded-full bg-white p-1">
+
+      <div>
+        <h1 class="text-3xl font-bold text-gradient-white mb-1 whitespace-nowrap">
+  ISPR Internship Portal
+</h1>
+
+          
+        <p class="text-green-100 text-sm font-medium">
+          Inter-Services Public Relations
+        </p>
+      </div>
+    </div>
+<!-- Navbar -->
+<nav class="hidden md:flex space-x-1 items-center pl-20 ">
+  <a href="index.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('dashboard')">
+    <i class="fas fa-tachometer-alt mr-2"></i>Dashboard
+  </a>
+  <a href="attendance.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('attendance')">
+    <i class="fas fa-calendar-check mr-2"></i>Attendance
+  </a>
+  <a href="portfolio.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('portfolio')">
+    <i class="fas fa-briefcase mr-2"></i>Portfolio
+  </a>
+  <a href="careers.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('careers')">
+    <i class="fas fa-rocket mr-2"></i>Careers
+  </a>
+  <a href="alumni.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('alumni')">
+    <i class="fas fa-users mr-2"></i>Alumni
+  </a>
+  <a href="apply.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('apply')">
+    <i class="fas fa-paper-plane mr-2"></i>Apply
+  </a>
+
+</nav>
+
+    
+  </div>
+</div>
+
+        <!-- Decorative elements -->
+        <div class="absolute top-0 right-0 w-32 h-32 opacity-10">
+            <i class="fas fa-star text-6xl text-yellow-300 floating-animation"></i>
+        </div>
+        <div class="absolute bottom-0 left-0 w-24 h-24 opacity-10">
+            <i class="fas fa-shield-alt text-4xl text-yellow-300 pulse-animation"></i>
+        </div>
+    </header>
+
+
+
+  <main class="container mx-auto px-6 py-8">
+    <section id="alumni" class="active-section">
+      <div class="mb-8">
+        <h2 class="text-3xl font-bold text-gray-800 mb-4">Alumni Network</h2>
+        <p class="text-gray-600">Connect with former ISPR interns and build professional relationships</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+        <!-- Featured Alumni -->
+        <div class="bg-white rounded-lg shadow-md p-6 text-center card-hover">
+            <div class="w-20 h-20 bg-blue-500 rounded-full mx-auto mb-4 flex items-center justify-center">
+                <span class="text-white text-2xl font-bold">W</span>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Waseem</h3>
+            <p class="text-gray-600 mb-2">Research Officer,ISPR</p>
+            <p class="text-sm text-gray-500 mb-4">Intern Batch 2022</p>
+            <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors"onclick="showNotification('Connection request sent!The alumni member will be notified.')">Connect</button>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md p-6 text-center card-hover">
+            <div class="w-20 h-20 bg-green-500 rounded-full mx-auto mb-4 flex items-center justify-center">
+                <span class="text-white text-2xl font-bold">HZ</span>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Hira Zafar</h3>
+            <p class="text-gray-600 mb-2">Media Manager,ISPR</p>
+            <p class="text-sm text-gray-500 mb-4">Intern Batch 2020</p>
+            <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors"onclick="showNotification('Connection request sent!The alumni member will be notified.')">Connect</button>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md p-6 text-center card-hover">
+            <div class="w-20 h-20 bg-purple-500 rounded-full mx-auto mb-4 flex items-center justify-center">
+                <span class="text-white text-2xl font-bold">MH</span>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Muhammad Hassan</h3>
+            <p class="text-gray-600 mb-2">Digital Content Lead,ISPR</p>
+            <p class="text-sm text-gray-500 mb-4">Intern Batch 2021</p>
+            <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition-colors"onclick="showNotification('Connection request sent!The alumni member will be notified.')">Connect</button>
+        </div>
+      </div>
+
+      <!-- Alumni Directory -->
+      <div class="bg-white rounded-lg shadow-md p-6">
+        <div class="flex justify-between items-center mb-6">
+            <h3 class="text-xl font-semibold">Alumni Directory</h3>
+            <div class="flex space-x-4">
+                <input type="text" placeholder="Search alumni..." class="border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                <select class="border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    <option>All Batches</option>
+                    <option>2024</option>
+                    <option>2023</option>
+                    <option>2022</option>
+                    <option>2021</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="space-y-4">
+            <div class="flex items-center justify-between p-4 border border-gray-200 rounded-lg hover:bg-gray-50">
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center">
+                        <span class="text-white font-bold">RK</span>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">Rabia Khan</h4>
+                        <p class="text-gray-600 text-sm">Communications Specialist, ISPR</p>
+                        <p class="text-gray-500 text-xs">Batch 2022</p>
+                    </div>
+                </div>
+                <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors"onclick="showNotification('Connection request sent!The alumni member will be notified.')">Connect</button>
+            </div>
+
+            <div class="flex items-center justify-between p-4 border border-gray-200 rounded-lg hover:bg-gray-50">
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center">
+                        <span class="text-white font-bold">TA</span>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">Tariq Ali</h4>
+                        <p class="text-gray-600 text-sm">Social Media Manager, Defense Ministry</p>
+                        <p class="text-gray-500 text-xs">Batch 2021</p>
+                    </div>
+                </div>
+                <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors"onclick="showNotification('Connection request sent!The alumni member will be notified.')">Connect</button>
+            </div>
+
+            <div class="flex items-center justify-between p-4 border border-gray-200 rounded-lg hover:bg-gray-50">
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center">
+                        <span class="text-white font-bold">ZS</span>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold">Zainab Shah</h4>
+                        <p class="text-gray-600 text-sm">Video Producer, Military Media</p>
+                        <p class="text-gray-500 text-xs">Batch 2020</p>
+                    </div>
+                </div>
+                <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition-colors"onclick="showNotification('Connection request sent!The alumni member will be notified.')">Connect</button>
+            </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+
+     <!-- Footer -->
+ <footer class="bg-[#062a1b] border-t mt-16">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-10 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div>
+              <div class="flex items-center space-x-3 mb-4">
+
+                        <img src="https://ispr.gov.pk/images/isprlogo-footer.png" > 
+                            
+                       
+          
+                    </div>
+                    <p class="text-gray-400 text-sm">Empowering the next generation of country</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-medium mb-3 text-white">Quick Links<b></b></h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-yellow-600">About ISPR</a></li>
+                        <li><a href="#" class="hover:text-yellow-600">Guidelines</a></li>
+                        <li><a href="#" class="hover:text-yellow-600">Resources</a></li>
+                        <li><a href="#" class="hover:text-yellow-600">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-medium mb-3 text-white">Contact<b></b></h4>
+                    <div class="space-y-2 text-sm text-gray-400">
+                        <p> careers@ispr.gov.pk</p>
+                       <p> +92-51-9271234</p>
+                      <p> ISPR HQ, Rawalpindi</p>
+                    </div>
+                </div>
+                
+                <div>
+<h4 class="font-medium mb-3 text-white">Follow Us</h4>
+<div class="flex space-x-3 text-lg"> 
+  <a href="#" class="text-[#1877F2] hover:text-gray-400 transition-colors duration-300">
+    <i class="fab fa-facebook"></i>
+  </a>
+  <a href="#" class="text-[#1DA1F2] hover:text-gray-400 transition-colors duration-300">
+    <i class="fab fa-twitter"></i>
+  </a>
+  <a href="#" class="text-[#E4405F] hover:text-gray-400 transition-colors duration-300">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="#" class="text-[#1DB954] hover:text-gray-400 transition-colors duration-300">
+    <i class="fab fa-spotify"></i>
+  </a>
+  <a href="#" class="text-[#FF0000] hover:text-gray-400 transition-colors duration-300">
+    <i class="fab fa-youtube"></i>
+  </a>
+</div>
+</div>
+</div>
+
+<div class="border-t mt-8 pt-8 text-center text-sm text-gray-400">
+<p>&copy; 2025 Inter-Services Public Relations. All rights reserved.</p> </div> </div>
+    </footer>
+
+
+  <script src="scripts.js"></script>
+</body>
+</html>

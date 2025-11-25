@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foundation University Internship Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="attendance.css">
+</head>
+<body class="bg-gray-50">
+
+
+<!-- Header -->
+    <header class="bg-[#0b422e] 100% text-white shadow-2xl relative">
+
+        <div class="container mx-auto px-4 py-4">
+  <div class="flex items-center justify-between">
+    <div class="flex items-center space-x-4">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Pakistan_Inter_Services_%28Emblem%29.png" 
+           alt="ISPR Logo" 
+           class="h-20  w-20 rounded-full bg-white p-1">
+
+      <div>
+        <h1 class="text-3xl font-bold text-gradient-white mb-1 whitespace-nowrap">
+  ISPR Internship Portal
+</h1>
+
+          
+        <p class="text-green-100 text-sm font-medium">
+          Inter-Services Public Relations
+        </p>
+      </div>
+    </div>
+    
+<!-- Navbar -->
+<nav class="hidden md:flex space-x-1 items-center pl-20 ">
+  <a href="index.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('dashboard')">
+    <i class="fas fa-tachometer-alt mr-2"></i>Dashboard
+  </a>
+  <a href="attendance.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('attendance')">
+    <i class="fas fa-calendar-check mr-2"></i>Attendance
+  </a>
+  <a href="portfolio.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('portfolio')">
+    <i class="fas fa-briefcase mr-2"></i>Portfolio
+  </a>
+  <a href="careers.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('careers')">
+    <i class="fas fa-rocket mr-2"></i>Careers
+  </a>
+  <a href="alumni.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('alumni')">
+    <i class="fas fa-users mr-2"></i>Alumni
+  </a>
+  <a href="apply.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('apply')">
+    <i class="fas fa-paper-plane mr-2"></i>Apply
+  </a>
+
+</nav>
+
+    
+  </div>
+</div>
+
+        <!-- Decorative elements -->
+        <div class="absolute top-0 right-0 w-32 h-32 opacity-10">
+            <i class="fas fa-star text-6xl text-yellow-300 floating-animation"></i>
+        </div>
+        <div class="absolute bottom-0 left-0 w-24 h-24 opacity-10">
+            <i class="fas fa-shield-alt text-4xl text-yellow-300 pulse-animation"></i>
+        </div>
+    </header>
+
+      <main class="container mx-auto px-6 py-8">
+    <section id="careers" class="active-section">
+      <div class="mb-8">
+        <h2 class="text-3xl font-bold text-gray-800 mb-4">Career Guidance</h2>
+        <p class="text-gray-600">Explore rewarding career opportunities in education, research, and administration</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Career Paths -->
+        <div class="space-y-6">
+            <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4"><span class="text-blue-600 text-xl">📢</span></div>
+                    <div>
+                        <h3 class="text-xl font-semibold">Public Relations Officer</h3>
+                        <p class="text-gray-600">Defense Communications</p>
+                    </div>
+                </div>
+                <p class="text-gray-600 mb-4">Manage public communications, media relations, and strategic messaging for military operations.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">Communications</span>
+                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">Strategy</span>
+                    <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-sm">Media</span>
+                </div>
+                <button class="btn-primary px-4 py-1.5">Learn more</button>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4"><span class="text-green-600 text-xl">📱</span></div>
+                    <div>
+                        <h3 class="text-xl font-semibold">Digital Media Specialist</h3>
+                        <p class="text-gray-600">Social Media & Content</p>
+                    </div>
+                </div>
+                <p class="text-gray-600 mb-4">Create and manage digital content, social media campaigns, and online presence for defense organizations.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">Social Media</span>
+                    <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-sm">Content</span>
+                    <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">Digital</span>
+                </div>
+                <button class="btn-primary px-4 py-1.5">Learn more</button>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mr-4"><span class="text-purple-600 text-xl">🎥</span></div>
+                    <div>
+                        <h3 class="text-xl font-semibold">Media Production Manager</h3>
+                        <p class="text-gray-600">Video & Audio Production</p>
+                    </div>
+                </div>
+                <p class="text-gray-600 mb-4">Oversee production of documentaries, training videos, and promotional content for military purposes.</p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-sm">Production</span>
+                    <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">Video</span>
+                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">Management</span>
+                </div>
+                <button class="btn-primary px-4 py-1.5">Learn more</button>
+            </div>
+        </div>
+
+        <!-- Career Resources -->
+        <div class="bg-white rounded-lg shadow-md p-6">
+            <h3 class="text-xl font-semibold mb-4">Career Resources</h3>
+            <div class="space-y-4">
+                <div class="border-l-4 border-blue-500 pl-4">
+                    <h4 class="font-semibold">Skills Assessment</h4>
+                    <p class="text-gray-600 text-sm">Evaluate your current skills and identify areas for improvement</p>
+                    <button class="mt-2 text-blue-600 hover:text-blue-800 text-sm font-medium">Take Assessment →</button>
+                </div>
+                <div class="border-l-4 border-green-500 pl-4">
+                    <h4 class="font-semibold">Training Programs</h4>
+                    <p class="text-gray-600 text-sm">Access specialized training courses for defense communications</p>
+                    <button class="mt-2 text-green-600 hover:text-green-800 text-sm font-medium">View Programs →</button>
+                </div>
+                <div class="border-l-4 border-purple-500 pl-4">
+                    <h4 class="font-semibold">Mentorship Program</h4>
+                    <p class="text-gray-600 text-sm">Connect with experienced professionals in your field of interest</p>
+                    <button class="mt-2 text-purple-600 hover:text-purple-800 text-sm font-medium">Find Mentor →</button>
+                </div>
+                <div class="border-l-4 border-yellow-500 pl-4">
+                    <h4 class="font-semibold">Job Opportunities</h4>
+                    <p class="text-gray-600 text-sm">Browse current openings in defense and government organizations</p>
+                    <button class="mt-2 text-yellow-600 hover:text-yellow-800 text-sm font-medium">View Jobs →</button>
+                </div>
+
+                <div class="border-l-4 border-pink-500 pl-4">
+                    <h4 class="font-semibold">Career Counseling</h4>
+                    <p class="text-gray-600 text-sm">Get personalized guidance from career advisors and counselors</p>
+                    <button class="mt-2 text-pink-600 hover:text-pink-800 text-sm font-medium">Get Guidance →</button>
+                </div>
+
+                <div class="border-l-4 border-teal-500 pl-4">
+                    <h4 class="font-semibold">Networking Events</h4>
+                    <p class="text-gray-600 text-sm">Join career fairs, webinars, and defense-related networking sessions</p>
+                    <button class="mt-2 text-teal-600 hover:text-teal-800 text-sm font-medium">Join Event →</button>
+                </div>
+            </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+            <!-- Footer -->
+ <footer class="bg-[#062a1b] border-t mt-16">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-10 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div>
+              <div class="flex items-center space-x-3 mb-4">
+
+                        <img src="https://ispr.gov.pk/images/isprlogo-footer.png" > 
+                            
+                       
+          
+                    </div>
+                    <p class="text-gray-400 text-sm">Empowering the next generation of country</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-medium mb-3 text-white">Quick Links<b></b></h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-yellow-600">About ISPR</a></li>
+                        <li><a href="#" class="hover:text-yellow-600">Guidelines</a></li>
+                        <li><a href="#" class="hover:text-yellow-600">Resources</a></li>
+                        <li><a href="#" class="hover:text-yellow-600">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-medium mb-3 text-white">Contact<b></b></h4>
+                    <div class="space-y-2 text-sm text-gray-400">
+                        <p> careers@ispr.gov.pk</p>
+                       <p> +92-51-9271234</p>
+                      <p> ISPR HQ, Rawalpindi</p>
+                    </div>
+                </div>
+                
+                <div>
+<h4 class="font-medium mb-3 text-white">Follow Us</h4>
+<div class="flex space-x-3 text-lg"> 
+  <a href="#" class="text-[#1877F2] hover:text-gray-400 transition-colors duration-300">
+    <i class="fab fa-facebook"></i>
+  </a>
+  <a href="#" class="text-[#1DA1F2] hover:text-gray-400 transition-colors duration-300">
+    <i class="fab fa-twitter"></i>
+  </a>
+  <a href="#" class="text-[#E4405F] hover:text-gray-400 transition-colors duration-300">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="#" class="text-[#1DB954] hover:text-gray-400 transition-colors duration-300">
+    <i class="fab fa-spotify"></i>
+  </a>
+  <a href="#" class="text-[#FF0000] hover:text-gray-400 transition-colors duration-300">
+    <i class="fab fa-youtube"></i>
+  </a>
+</div>
+</div>
+</div>
+
+<div class="border-t mt-8 pt-8 text-center text-sm text-gray-400">
+<p>&copy; 2025 Inter-Services Public Relations. All rights reserved.</p> </div> </div>
+    </footer>
+  <script src="scripts.js"></script>
+</body>
+</html>

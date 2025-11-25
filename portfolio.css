@@ -1,0 +1,90 @@
+/* portfolio.css — standalone for portfolio.html */
+:root{
+  --primary-green:#063d24;
+  --secondary-green:#2d7a57;
+  --accent-gold:#d4af37;
+  --white:#ffffff;
+  --shadow:rgba(26,95,63,0.1);
+}
+
+/* BASE */
+*{box-sizing:border-box;font-family:'Inter',sans-serif}
+body{
+  background:linear-gradient(135deg,#f8f9fa 0%,#e8f5e8 100%);
+  overflow-x:hidden
+}
+
+/* header/nav basics used in header */
+.nav-link{
+  position:relative;
+  transition:all .3s ease;
+  padding:8px 16px;
+  border-radius:8px
+}
+.nav-link::before{
+  content:'';
+  position:absolute;
+  top:0;left:0;right:0;bottom:0;
+  background:rgba(212,175,55,0.1);
+  border-radius:8px;transform:scaleX(0);
+  transition:transform .3s ease
+}
+.nav-link:hover::before{transform:scaleX(1)}
+.nav-link:hover{
+  color:var(--accent-gold);
+  transform:translateY(-2px)
+}
+
+/* Primary button used for 'View Project' and 'Add Project' */
+.btn-primary{
+  background:linear-gradient(135deg,var(--primary-green),var(--secondary-green));
+  border:none;color:#fff;
+  padding:12px 18px;
+  border-radius:10px;
+  font-weight:600;
+  position:relative;overflow:hidden;
+}
+.btn-primary::before{
+  content:'';
+  position:absolute;
+  top:0;left:-100%;width:100%;
+  height:100%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,0.15),transparent);
+  transition:left .6s}
+.btn-primary:hover::before{left:100%}
+.btn-primary:hover{transform:translateY(-2px)}
+
+/* PORTFOLIO CARD (simple, tailored to markup) */
+.card{
+  background:#fff;
+  border-radius:12px;
+  box-shadow:0 10px 25px rgba(15,24,20,0.05);
+  overflow:hidden;
+}
+.card .h-32{height:8rem}
+.card .p-4{padding:1rem}
+
+/* TAGS (small badge-like labels inside portfolio card) */
+.card .tag{
+  display:inline-block;
+  padding:4px 8px;
+  border-radius:8px;
+  font-size:.75rem;
+  font-weight:600;
+}
+
+/* small helper */
+.section-divider{
+  height:2px;
+  background:linear-gradient(90deg,transparent,var(--accent-gold),transparent);
+  margin:2rem 0
+}
+
+.footer-logo {
+  width: 75px;   /* change this value */
+  height: auto;  /* keeps aspect ratio */
+  border-radius: 5px; /* optional for smooth corners */
+}
+
+/* small animations */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}

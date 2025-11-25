@@ -1,0 +1,178 @@
+/* careers.css — standalone for careers.html */
+
+/* ========== VARIABLES ========== */
+:root{
+  --primary-green: #063d24;
+  --secondary-green: #2d7a57;
+  --accent-gold: #d4af37;
+  --white: #ffffff;
+  --muted-bg: #f8f9fa;
+  --card-shadow: rgba(15,24,20,0.06);
+  --accent-shadow: rgba(26,95,63,0.12);
+}
+
+/* ========== BASE ========== */
+*{box-sizing:border-box;font-family:'Inter',sans-serif}
+html,body{height:100%}
+body{
+  margin:0;
+  background: linear-gradient(135deg,var(--muted-bg) 0%, #e8f5e8 100%);
+  color:#1f2937;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+a{color:inherit}
+
+/* ========== HEADER / NAV HELPERS ========== */
+.nav-link{
+  position:relative;
+  transition:all .22s ease;
+  padding:8px 14px;
+  border-radius:8px;
+  display:inline-flex;
+  align-items:center;
+}
+.nav-link::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:rgba(212,175,55,0.06);
+  border-radius:8px;
+  transform:scaleX(0);
+  transform-origin:left center;
+  transition:transform .28s ease;
+  pointer-events:none;
+}
+.nav-link:hover::before{ transform:scaleX(1); }
+.nav-link:hover{ color:var(--accent-gold); transform:translateY(-2px); }
+
+/* Primary button used across page (header + learn more) */
+.btn-primary{
+  background: linear-gradient(135deg,var(--primary-green),var(--secondary-green));
+  border: none;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight:600;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  cursor:pointer;
+  position:relative;
+  overflow:hidden;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.btn-primary::before{
+  content:'';
+  position:absolute;
+  top:0;
+  left:-100%;
+  width:100%;
+  height:100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.12), transparent);
+  transition:left .55s ease;
+}
+.btn-primary:hover::before{ left:100%; }
+.btn-primary:hover{ transform:translateY(-2px); box-shadow:0 8px 20px var(--accent-shadow); }
+
+/* ========== CARD / INTERACTIVE ========== */
+/* used by .card-hover on career path cards */
+.card-hover{
+  position:relative;
+  overflow:hidden;
+  border-radius:12px;
+  transition:transform .34s cubic-bezier(.175,.885,.32,1.275), box-shadow .34s ease;
+  background:#fff;
+  box-shadow: 0 10px 25px rgba(15,24,20,0.04);
+}
+.card-hover::before{
+  content:'';
+  position:absolute; inset:0;
+  left:-100%;
+  background: linear-gradient(90deg, transparent, rgba(212,175,55,0.06), transparent);
+  transition:left .6s ease;
+}
+.card-hover:hover::before{ left:100%; }
+.card-hover:hover{ transform:translateY(-8px); box-shadow:0 25px 50px -12px var(--accent-shadow); }
+
+/* light glow helper if you want to add */
+.glow-effect{ box-shadow: 0 10px 30px rgba(212,175,55,0.08); }
+
+/* ========== CAREER PATH STYLES ========== */
+.career-list { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+@media (min-width: 1024px){ .career-list { grid-template-columns: 1fr; } } /* page already uses grid classes */
+
+/* small header in card */
+.card-head{ display:flex; align-items:center; gap:0.75rem; margin-bottom:0.5rem; }
+.card-head .icon-wrap { width:48px; height:48px; border-radius:8px; display:flex; align-items:center; justify-content:center; }
+
+/* tag pill fallback (if you prefer semantic classes instead of Tailwind) */
+.tag-pill{
+  display:inline-block; padding:6px 10px; border-radius:8px; font-size:0.85rem; font-weight:600;
+  background:rgba(0,0,0,0.03);
+}
+
+/* ========== CAREER RESOURCES LIST ========== */
+/* HTML currently uses tailwind's border-l-4 + pl-4 — this provides a small fallback style
+   and a more consistent layout for browsers without tailwind. If you want, add class
+   "resource-item" to those resource blocks to get this appearance. */
+.resource-item{
+  background:transparent;
+  border-left:4px solid var(--primary-green);
+  padding-left:1rem;
+  margin-bottom:1rem;
+  padding-top:.4rem;
+  padding-bottom:.4rem;
+}
+.resource-item h4{ 
+  margin:0 0 .25rem 0; 
+  font-size:1rem; 
+  font-weight:700 
+}
+.resource-item p{ 
+  margin:0; 
+  font-size:.93rem; 
+  color:#59616a
+ }
+
+/* small resource action button (fallback) */
+.resource-item .resource-action{
+  display:inline-block;
+  margin-top:.5rem;
+  background:transparent;
+  border:none;
+  color:var(--primary-green);
+  font-weight:600;
+  cursor:pointer;
+  padding:6px 8px;
+}
+.resource-item .resource-action:hover{ 
+  text-decoration:underline; 
+  color:var(--secondary-green); 
+}
+
+.footer-logo {
+  width: 75px;   /* change this value */
+  height: auto;  /* keeps aspect ratio */
+  border-radius: 5px; /* optional for smooth corners */
+}
+
+/* ========== UTILITIES & ANIMATIONS ========== */
+.section-divider{ 
+  height:2px;
+   background: linear-gradient(90deg,transparent,var(--accent-gold),transparent); margin:1.5rem 0; }
+
+/* subtle animations used on header decor */
+@keyframes float { 0%,100%{ transform:translateY(0px) } 50%{ transform:translateY(-8px) } }
+@keyframes pulse { 0%,100%{ opacity:1 } 50%{ opacity:.7 } }
+.floating-animation{ animation: float 6s ease-in-out infinite }
+.pulse-animation{ animation: pulse 2s infinite }
+
+/* simple fade-in for section reveals */
+@keyframes fadeInUp { from{ opacity:0; transform:translateY(18px) } to{ opacity:1; transform:none } }
+.active-section{ animation: fadeInUp .46s ease-out both }
+
+/* small responsive tweaks to keep spacing tidy */
+@media (min-width:768px){
+  .container { max-width:1100px; margin-left:auto; margin-right:auto; padding-left:16px; padding-right:16px; }
+}

@@ -1,0 +1,73 @@
+/* attendance.css — standalone for attendance.html (minimal & focused) */
+:root{
+  --primary-green:#063d24;
+  --secondary-green:#2d7a57;
+  --accent-gold:#d4af37;
+  --white:#ffffff;
+  --shadow:rgba(26,95,63,0.1);
+}
+
+/* BASE */
+*{box-sizing:border-box;font-family:'Inter',sans-serif}
+body{background:linear-gradient(135deg,#f8f9fa 0%,#e8f5e8 100%);overflow-x:hidden}
+
+/* header/nav */
+.nav-link{
+  position:relative;
+  transition:all .3s ease;
+  padding:8px 16px;
+  border-radius:8px
+}
+.nav-link::before{
+  content:'';
+  position:absolute;
+  top:0;left:0;right:0;bottom:0;
+  background:rgba(212,175,55,0.1);
+  border-radius:8px;
+  transform:scaleX(0);transition:transform .3s ease
+}
+.nav-link:hover::before{transform:scaleX(1)}
+.nav-link:hover{color:var(--accent-gold);
+  transform:translateY(-2px)}
+
+/* Attendance table / list styling */
+.attendance-table{
+  width:100%
+  ;border-collapse:collapse;
+  background:#fff;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(15,24,20,0.05)
+}
+.attendance-table th, .attendance-table td{
+  padding:12px 16px;
+  text-align:left;
+  border-bottom:1px solid #f1f5f9
+}
+.attendance-table tr:last-child td{border-bottom:0}
+
+/* small progress bar for percent (if used) */
+.progress-bar{
+  height:12px;
+  border-radius:8px;
+  background:linear-gradient(90deg,var(--primary-green),var(--accent-gold));
+  position:relative;
+  overflow:hidden
+}
+.progress-wrapper{
+  background:#eef2f7;
+  padding:6px;
+  border-radius:10px
+}
+
+.footer-logo {
+  width: 75px;   /* change this value */
+  height: auto;  /* keeps aspect ratio */
+  border-radius: 5px; /* optional for smooth corners */
+}
+
+/* button fallback */
+.btn-primary{background:linear-gradient(135deg,var(--primary-green),var(--secondary-green));border:none;color:#fff;padding:8px 14px;border-radius:10px}
+
+/* animations */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}

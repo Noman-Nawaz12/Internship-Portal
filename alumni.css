@@ -1,0 +1,89 @@
+/* alumni.css — standalone for alumni.html */
+:root{
+  --primary-green:#063d24;
+  --secondary-green:#2d7a57;
+  --accent-gold:#d4af37;
+  --white:#ffffff;
+  --shadow:rgba(26,95,63,0.1);
+}
+
+/* BASE */
+*{box-sizing:border-box;
+  font-family:'Inter',sans-serif}
+body{background:linear-gradient(135deg,#f8f9fa 0%,#e8f5e8 100%);
+  overflow-x:hidden}
+
+/* header/nav */
+.nav-link{
+  position:relative;
+  transition:all .3s ease;
+  padding:8px 16px;
+  border-radius:8px
+}
+.nav-link::before{
+  content:'';
+  position:absolute;
+  top:0;left:0;right:0;bottom:0;
+  background:rgba(212,175,55,0.1);
+  border-radius:8px;
+  transform:scaleX(0);
+  transition:transform .3s ease
+}
+.nav-link:hover::before{transform:scaleX(1)}
+.nav-link:hover{color:var(--accent-gold);
+  transform:translateY(-2px)}
+
+/* CARDS used in alumni featured block */
+.card-hover{
+  transition:all .4s ease;
+  position:relative;
+  overflow:hidden;
+  border-radius:12px;
+  background:#fff;
+  padding:1.5rem;
+  box-shadow:0 10px 20px rgba(15,24,20,0.06);
+}
+.card-hover:hover{transform:translateY(-6px);
+  box-shadow:0 25px 50px -12px var(--shadow)}
+
+/* LIST / DIRECTORY rows (matching markup) */
+.alumni-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:1rem;
+  border:1px solid #eef2f7;
+  border-radius:10px;
+  transition:background .2s
+}
+.alumni-row:hover{background:#fbfdff}
+
+/* small avatar initial */
+.alumni-avatar{
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  font-weight:700
+}
+
+.footer-logo {
+  width: 75px;   /* change this value */
+  height: auto;  /* keeps aspect ratio */
+  border-radius: 5px; /* optional for smooth corners */
+}
+
+/* Connect button (page uses colored BG classes inline; provide fallback style) */
+.connect-btn{padding:8px 14px;border-radius:8px;color:#fff;font-weight:600;background:#0b74d1;border:none;cursor:pointer}
+.connect-btn:hover{filter:brightness(.95)}
+
+/* utilities */
+.section-divider{height:2px;
+  background:linear-gradient(90deg,transparent,var(--accent-gold),transparent);
+  margin:2rem 0}
+
+/* animations */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}

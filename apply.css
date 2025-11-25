@@ -1,0 +1,81 @@
+/* apply.css — standalone for apply.html (form / contact / apply page) */
+:root{
+  --primary-green:#063d24;
+  --secondary-green:#2d7a57;
+  --accent-gold:#d4af37;
+  --white:#ffffff;
+  --shadow:rgba(26,95,63,0.1);
+}
+
+/* BASE */
+*{
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif}
+body{
+  background:linear-gradient(135deg,#f8f9fa 0%,#e8f5e8 100%);
+  overflow-x:hidden
+}
+
+/* header/nav */
+.nav-link{
+  position:relative;
+  transition:all .3s ease;
+  padding:8px 16px;
+  border-radius:8px
+}
+.nav-link::before{
+  content:'';
+  position:absolute;
+  top:0;left:0;right:0;bottom:0;
+  background:rgba(212,175,55,0.1);
+  border-radius:8px;
+  transform:scaleX(0);
+  transition:transform .3s ease
+}
+.nav-link:hover::before{transform:scaleX(1)}
+.nav-link:hover{
+  color:var(--accent-gold);
+  transform:translateY(-2px)
+}
+
+/* FORM INPUTS (apply page) */
+.form-input{
+  border:2px solid #e5e7eb;
+  border-radius:12px;
+  padding:12px 16px;
+  transition:all .3s ease;
+  background:rgba(255,255,255,0.95)
+}
+.form-input:focus{
+  border-color:var(--primary-green);
+  box-shadow:0 0 0 3px rgba(26,95,63,0.08);
+  background:#fff
+}
+
+/* submit */
+.btn-primary{
+  background:linear-gradient(135deg,var(--primary-green),var(--secondary-green));
+  border:none;
+  color:#fff;
+  padding:12px 18px;
+  border-radius:10px
+}
+
+/* small helper */
+.section-divider{
+  height:2px;
+  background:linear-gradient(90deg,transparent,var(--accent-gold),transparent);
+  margin:2rem 4
+}
+
+.footer-logo {
+  width: 75px;   /* change this value */
+  height: auto;  /* keeps aspect ratio */
+  border-radius: 5px; /* optional for smooth corners */
+}
+
+
+/* animations */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+

@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foundation University Internship Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="attendance.css">
+     <!-- <link rel="stylesheet" href="styles.css"> -->
+</head>
+<body class="bg-gray-50">
+
+
+ <!-- Header -->
+    <header class="bg-[#0b422e] 100% text-white shadow-2xl relative">
+
+        <div class="container mx-auto px-4 py-4">
+  <div class="flex items-center justify-between">
+    <div class="flex items-center space-x-4">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Pakistan_Inter_Services_%28Emblem%29.png" 
+           alt="ISPR Logo" 
+           class="h-20  w-20 rounded-full bg-white p-1">
+
+      <div>
+        <h1 class="text-3xl font-bold text-gradient-white mb-1 whitespace-nowrap">
+  ISPR Internship Portal
+</h1>
+
+          
+        <p class="text-green-100 text-sm font-medium">
+          Inter-Services Public Relations
+        </p>
+      </div>
+    </div>
+    
+<!-- Navbar -->
+<nav class="hidden md:flex space-x-1 items-center pl-20 ">
+  <a href="index.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('dashboard')">
+    <i class="fas fa-tachometer-alt mr-2"></i>Dashboard
+  </a>
+  <a href="attendance.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('attendance')">
+    <i class="fas fa-calendar-check mr-2"></i>Attendance
+  </a>
+  <a href="portfolio.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('portfolio')">
+    <i class="fas fa-briefcase mr-2"></i>Portfolio
+  </a>
+  <a href="careers.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('careers')">
+    <i class="fas fa-rocket mr-2"></i>Careers
+  </a>
+  <a href="alumni.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('alumni')">
+    <i class="fas fa-users mr-2"></i>Alumni
+  </a>
+  <a href="apply.html" class="nav-link text-white relative z-10 flex items-center" onclick="showSection('apply')">
+    <i class="fas fa-paper-plane mr-2"></i>Apply
+  </a>
+
+</nav>
+
+    
+  </div>
+</div>
+
+        <!-- Decorative elements -->
+        <div class="absolute top-0 right-0 w-32 h-32 opacity-10">
+            <i class="fas fa-star text-6xl text-yellow-300 floating-animation"></i>
+        </div>
+        <div class="absolute bottom-0 left-0 w-24 h-24 opacity-10">
+            <i class="fas fa-shield-alt text-4xl text-yellow-300 pulse-animation"></i>
+        </div>
+    </header>
+
+
+ <main class="container mx-auto px-6 py-8">
+    <section id="attendance" class="active-section">
+      <div class="mb-8">
+        <h2 class="text-3xl font-bold text-gray-800 mb-4">Attendance & Project Tracking</h2>
+        <p class="text-gray-600">Monitor your daily attendance and project progress</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Attendance Tracker -->
+        <div class="bg-white rounded-lg shadow-md p-6">
+            <h3 class="text-xl font-semibold mb-4">Daily Attendance</h3>
+            <div class="space-y-4">
+                <div class="flex justify-between items-center p-3 bg-green-50 rounded-lg">
+                    <span class="font-medium">Today - Aug 15, 2025</span>
+                    <span class="bg-green-500 text-white px-3 py-1 rounded-full text-sm">Present</span>
+                </div>
+                <div class="flex justify-between items-center p-3 bg-green-50 rounded-lg">
+                    <span class="font-medium">Aug 14, 2025</span>
+                    <span class="bg-green-500 text-white px-3 py-1 rounded-full text-sm">Present</span>
+                </div>
+                <div class="flex justify-between items-center p-3 bg-red-50 rounded-lg">
+                    <span class="font-medium">Aug 13, 2025</span>
+                    <span class="bg-red-500 text-white px-3 py-1 rounded-full text-sm">Absent</span>
+                </div>
+            </div>
+            <div class="mt-6 p-4 bg-blue-50 rounded-lg">
+                <p class="text-sm text-blue-800"><strong>Attendance Rate:</strong> 92% (23/25 days)</p>
+            </div>
+        </div>
+
+        <!-- Project Progress -->
+        <div class="bg-white rounded-lg shadow-md p-6">
+            <h3 class="text-xl font-semibold mb-4">Project Progress</h3>
+            <div class="space-y-4">
+                <div class="border-l-4 border-blue-500 pl-6 bg-blue-50 rounded-r-lg p-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <h4 class="font-bold text-lg text-blue-800">Media Campaign Analysis</h4>
+                        <span class="badge">75%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-3 mt-3">
+                        <div class="progress-bar h-3 rounded-full" style="width: 75%"></div>
+                    </div>
+                    <p class="text-sm text-gray-600 mt-2 flex items-center"><i class="fas fa-clock mr-2 text-blue-500"></i>Due: July 20, 2025</p>
+                </div>
+                <div class="border-l-4 border-green-500 pl-6 bg-green-50 rounded-r-lg p-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <h4 class="font-bold text-lg text-green-800">Social Media Strategy</h4>
+                        <span class="badge bg-green-100 text-green-800">100%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-3 mt-3">
+                        <div class="progress-bar h-3 rounded-full bg-gradient-to-r from-green-500 to-green-600" style="width: 100%"></div>
+                    </div>
+                    <p class="text-sm text-gray-600 mt-2 flex items-center"><i class="fas fa-check-circle mr-2 text-green-500"></i>Submitted Successfully</p>
+                </div>
+                <div class="border-l-4 border-yellow-500 pl-6 bg-yellow-50 rounded-r-lg p-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <h4 class="font-bold text-lg text-yellow-800">Press Release Writing</h4>
+                        <span class="badge bg-yellow-100 text-yellow-800">45%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-3 mt-3">
+                        <div class="progress-bar h-3 rounded-full bg-gradient-to-r from-yellow-500 to-yellow-600" style="width: 45%"></div>
+                    </div>
+                    <p class="text-sm text-gray-600 mt-2 flex items-center"><i class="fas fa-hourglass-half mr-2 text-yellow-500"></i>Due: July 25, 2025</p>
+                </div>
+            </div>
+        </div>
+      </div>
+
+      <!-- Attendance Marking Form -->
+      <div class="bg-white rounded-lg shadow-md p-6 mt-8">
+        <h3 class="text-xl font-semibold mb-4">Mark Attendance</h3>
+        <form class="space-y-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <input type="text" placeholder="Roll No " class="border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <input type="text" placeholder="Full Name" class="border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <input type="text" placeholder="University" class="border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <select class="border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option>Status</option>
+                    <option>Present</option>
+                    <option>Absent</option>
+                </select>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <input type="text" placeholder="Roll No" class="border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <input type="text" placeholder="Full Name" class="border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <input type="text" placeholder="University" class="border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <select class="border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option>Status</option>
+                    <option>Present</option>
+                    <option>Absent</option>
+                </select>
+            </div>
+
+            <div class="text-right">
+                  <button type="button" class="btn-primary px-4 py-1.5" onclick="showNotification('Attendance saved successfully!')">
+   Save Attendance
+</button>
+            </div>
+        </form>
+      </div>
+
+    </section>
+  </main>
+
+
+     <!-- Footer -->
+ <footer class="bg-[#062a1b] border-t mt-16">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-10 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div>
+              <div class="flex items-center space-x-3 mb-4">
+
+                        <img src="https://ispr.gov.pk/images/isprlogo-footer.png" > 
+                            
+                       
+          
+                    </div>
+                    <p class="text-gray-400 text-sm">Empowering the next generation of country</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-medium mb-3 text-white">Quick Links<b></b></h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-yellow-600">About ISPR</a></li>
+                        <li><a href="#" class="hover:text-yellow-600">Guidelines</a></li>
+                        <li><a href="#" class="hover:text-yellow-600">Resources</a></li>
+                        <li><a href="#" class="hover:text-yellow-600">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-medium mb-3 text-white">Contact<b></b></h4>
+                    <div class="space-y-2 text-sm text-gray-400">
+                        <p> careers@ispr.gov.pk</p>
+                       <p> +92-51-9271234</p>
+                      <p> ISPR HQ, Rawalpindi</p>
+                    </div>
+                </div>
+                
+                <div>
+<h4 class="font-medium mb-3 text-white">Follow Us</h4>
+<div class="flex space-x-3 text-lg"> 
+  <a href="#" class="text-[#1877F2] hover:text-gray-400 transition-colors duration-300">
+    <i class="fab fa-facebook"></i>
+  </a>
+  <a href="#" class="text-[#1DA1F2] hover:text-gray-400 transition-colors duration-300">
+    <i class="fab fa-twitter"></i>
+  </a>
+  <a href="#" class="text-[#E4405F] hover:text-gray-400 transition-colors duration-300">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="#" class="text-[#1DB954] hover:text-gray-400 transition-colors duration-300">
+    <i class="fab fa-spotify"></i>
+  </a>
+  <a href="#" class="text-[#FF0000] hover:text-gray-400 transition-colors duration-300">
+    <i class="fab fa-youtube"></i>
+  </a>
+</div>
+</div>
+</div>
+
+<div class="border-t mt-8 pt-8 text-center text-sm text-gray-400">
+<p>&copy; 2025 Inter-Services Public Relations. All rights reserved.</p> </div> </div>
+    </footer>
+
+
+
+  <script src="scripts.js"></script>
+</body>
+</html>
